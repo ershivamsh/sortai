@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SortAI</string>
+    <string name="starting">Starting SortAI\u2026</string>
+    <string name="server_settings">Server settings</string>
+    <string name="server_title">SortAI server</string>
+    <string name="server_body">Enter the address shown by the server computer on the same Wi-Fi, for example http://192.168.1.5:8014/</string>
+    <string name="server_body_error">Could not reach the SortAI server.</string>
+    <string name="connect">Connect</string>
+    <string name="cancel">Cancel</string>
+    <string name="exit">Exit</string>
+    <string name="choose_photo">Choose a photo</string>
+</resources>

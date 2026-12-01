@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_paper">#F7F6F2</color>
+    <color name="app_green">#0F7A57</color>
+    <color name="app_green_dark">#0F5132</color>
+</resources>
